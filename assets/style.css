@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --bg: #F7F7F5;
+  --surface: #FFFFFF;
+  --border: #E4E2DC;
+  --text-primary: #1D1D1B;
+  --text-secondary: #6B6A64;
+  --accent: #0F6E56;
+  --positive: #0F6E56;
+  --negative: #C0392B;
+  --warning-bg: #FAEEDA;
+  --warning-text: #854F0B;
+  --error-bg: #FCEBEB;
+  --error-text: #791F1F;
+  --radius: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  font-family: 'Inter', system-ui, sans-serif;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.page {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 3rem;
+}
+
+.header {
+  margin-bottom: 1.75rem;
+}
+
+.header h1 {
+  font-size: 26px;
+  font-weight: 600;
+  margin: 0 0 4px;
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin: 0;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+}
+
+.controls {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.25rem;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 220px;
+}
+
+.control-group label {
+  font-size: 13px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.control-group input[type="text"] {
+  height: 38px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  padding: 0 12px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.control-group input[type="text"]:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(15, 110, 86, 0.12);
+}
+
+.stat-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin-bottom: 1.25rem;
+}
+
+.stat-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin: 0 0 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.stat-value {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.stat-value.positive {
+  color: var(--positive);
+}
+
+.stat-value.negative {
+  color: var(--negative);
+}
+
+.graph-card {
+  min-height: 340px;
+}
+
+.state-message {
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-top: 0.75rem;
+}
+
+.state-info {
+  color: var(--text-secondary);
+}
+
+.state-warning {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.state-error {
+  background: var(--error-bg);
+  color: var(--error-text);
+}
+
+.footer {
+  margin-top: 2rem;
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+/* DatePickerRange overrides to match the rest of the UI */
+.DateInput_input {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 14px;
+  border-bottom: none !important;
+}
+
+.DateRangePickerInput {
+  border-radius: 8px;
+  border: 1px solid var(--border) !important;
+}
